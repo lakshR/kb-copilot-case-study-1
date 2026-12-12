@@ -89,7 +89,9 @@ act("ACT 3b - FALLBACK: primary generation model FAILS -> second model -> offlin
 faults.set_fault("llm_small", "error")
 r = cp.answer("E-5022 on EdgeCam C3 - what is the fix?")  # confident -> routed to small, which is down
 show(r)
-check("small model down -> fell back to the large model", r["model"] == "claude-sonnet-5-5" and not r["abstained"])
+check("small model down -> fell back to the other model",
+      bool(r["events"]) and r["events"][0]["type"] == "llm_fallback" and r["model"] not in (r["events"][0]["failed"], "extractive-offline")
+      and not r["abstained"])
 print("\n  ...and now BOTH LLMs down (large one times out):")
 faults.set_fault("llm_large", "timeout")
 r = cp.answer("E-5022 on EdgeCam C3 - what is the fix?"); show(r)
