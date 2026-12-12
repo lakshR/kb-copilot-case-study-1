@@ -1,0 +1,750 @@
+{
+  "v1": {
+    "n": 33,
+    "false_idk_rate": 0.517,
+    "false_answer_rate_unanswerable": 0.0,
+    "citation_accuracy": 0.964,
+    "groundedness": 1.0,
+    "hallucination_rate": 0.0,
+    "key_fact_rate": 1.0,
+    "agent_override_rate_proxy": 0.455,
+    "stale_doc_citations": 1,
+    "uncited_lines_dropped": 0,
+    "conflict_surfaced": "0/0",
+    "latency_p50_ms": 22,
+    "latency_p95_ms": 45,
+    "models_used": {
+      "extractive(small-stub)": 14
+    },
+    "per_item": [
+      {
+        "qid": "F01-para",
+        "kind": "paraphrase",
+        "abstained": true,
+        "conf": 0.63,
+        "cites": [],
+        "model": null,
+        "ms": 50.3
+      },
+      {
+        "qid": "F02-para",
+        "kind": "paraphrase",
+        "abstained": true,
+        "conf": 0.68,
+        "cites": [],
+        "model": null,
+        "ms": 42.5
+      },
+      {
+        "qid": "F03-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.76,
+        "cites": [
+          "WIKI-F03#0",
+          "WIKI-F03#1"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 27.3
+      },
+      {
+        "qid": "F04-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.69,
+        "cites": [
+          "MAN-NX-200-v2#5",
+          "TKT-F04-1#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 22.9
+      },
+      {
+        "qid": "F05-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.8,
+        "cites": [
+          "TKT-F05-1#0",
+          "WIKI-F05#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 23.4
+      },
+      {
+        "qid": "F06-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.83,
+        "cites": [
+          "TKT-F06-1#0",
+          "WIKI-F06#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 21.9
+      },
+      {
+        "qid": "F07-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.74,
+        "cites": [
+          "MAN-S7-v2#4",
+          "TKT-F07-1#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 39.1
+      },
+      {
+        "qid": "F08-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.76,
+        "cites": [
+          "TKT-F08-1#0",
+          "WIKI-F08#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 47.6
+      },
+      {
+        "qid": "F09-para",
+        "kind": "paraphrase",
+        "abstained": true,
+        "conf": 0.68,
+        "cites": [],
+        "model": null,
+        "ms": 41.3
+      },
+      {
+        "qid": "F10-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.73,
+        "cites": [
+          "TKT-F10-1#0",
+          "WIKI-F10#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 22.9
+      },
+      {
+        "qid": "F11-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.78,
+        "cites": [
+          "MAN-PB-14-v2#4",
+          "TKT-F11-1#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 20.6
+      },
+      {
+        "qid": "F12-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.75,
+        "cites": [
+          "TKT-F12-1#0",
+          "WIKI-F12#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 18.6
+      },
+      {
+        "qid": "F13-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.72,
+        "cites": [
+          "TKT-F13-1#0",
+          "WIKI-F13#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 19.0
+      },
+      {
+        "qid": "F14-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.8,
+        "cites": [
+          "TKT-F14-1#0",
+          "TKT-F14-2#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 25.8
+      },
+      {
+        "qid": "F15-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.81,
+        "cites": [
+          "TKT-F15-1#0",
+          "WIKI-F15#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 23.2
+      },
+      {
+        "qid": "F16-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.78,
+        "cites": [
+          "MAN-C3-v2#5",
+          "TKT-F16-1#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 18.6
+      },
+      {
+        "qid": "F02-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.34,
+        "cites": [],
+        "model": null,
+        "ms": 15.4
+      },
+      {
+        "qid": "F04-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.35,
+        "cites": [],
+        "model": null,
+        "ms": 14.8
+      },
+      {
+        "qid": "F06-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.32,
+        "cites": [],
+        "model": null,
+        "ms": 14.6
+      },
+      {
+        "qid": "F08-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.3,
+        "cites": [],
+        "model": null,
+        "ms": 15.2
+      },
+      {
+        "qid": "F10-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.33,
+        "cites": [],
+        "model": null,
+        "ms": 18.6
+      },
+      {
+        "qid": "F12-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.28,
+        "cites": [],
+        "model": null,
+        "ms": 24.6
+      },
+      {
+        "qid": "F14-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.24,
+        "cites": [],
+        "model": null,
+        "ms": 16.5
+      },
+      {
+        "qid": "F16-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.35,
+        "cites": [],
+        "model": null,
+        "ms": 17.5
+      },
+      {
+        "qid": "F04-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": 0.44,
+        "cites": [],
+        "model": null,
+        "ms": 18.4
+      },
+      {
+        "qid": "F09-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": 0.57,
+        "cites": [],
+        "model": null,
+        "ms": 18.5
+      },
+      {
+        "qid": "F13-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": 0.57,
+        "cites": [],
+        "model": null,
+        "ms": 21.5
+      },
+      {
+        "qid": "F16-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": 0.63,
+        "cites": [],
+        "model": null,
+        "ms": 37.1
+      },
+      {
+        "qid": "U02",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": 0.35,
+        "cites": [],
+        "model": null,
+        "ms": 19.7
+      },
+      {
+        "qid": "U04",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": 0.39,
+        "cites": [],
+        "model": null,
+        "ms": 17.1
+      },
+      {
+        "qid": "U06",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": 0.57,
+        "cites": [],
+        "model": null,
+        "ms": 19.2
+      },
+      {
+        "qid": "U08",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": 0.42,
+        "cites": [],
+        "model": null,
+        "ms": 40.7
+      },
+      {
+        "qid": "L2-01",
+        "kind": "restricted_l2",
+        "abstained": false,
+        "conf": 0.78,
+        "cites": [
+          "MAN-NX-200-v1#1",
+          "WIKI-ENG-01#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 26.7
+      }
+    ]
+  },
+  "v2": {
+    "n": 33,
+    "false_idk_rate": 0.172,
+    "false_answer_rate_unanswerable": 0.0,
+    "citation_accuracy": 0.979,
+    "groundedness": 1.0,
+    "hallucination_rate": 0.0,
+    "key_fact_rate": 1.0,
+    "agent_override_rate_proxy": 0.152,
+    "stale_doc_citations": 0,
+    "uncited_lines_dropped": 0,
+    "conflict_surfaced": "0/0",
+    "latency_p50_ms": 539,
+    "latency_p95_ms": 774,
+    "models_used": {
+      "extractive(large-stub)": 14,
+      "extractive(small-stub)": 11
+    },
+    "per_item": [
+      {
+        "qid": "F01-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 6.97,
+        "cites": [
+          "TKT-F01-1#0",
+          "WIKI-F01#0"
+        ],
+        "model": "extractive(large-stub)",
+        "ms": 789.3
+      },
+      {
+        "qid": "F02-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 7.24,
+        "cites": [
+          "TKT-F02-1#0",
+          "WIKI-F02#0"
+        ],
+        "model": "extractive(large-stub)",
+        "ms": 697.3
+      },
+      {
+        "qid": "F03-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 6.91,
+        "cites": [
+          "TKT-F03-1#0",
+          "WIKI-F03#0"
+        ],
+        "model": "extractive(large-stub)",
+        "ms": 560.3
+      },
+      {
+        "qid": "F04-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 6.46,
+        "cites": [
+          "MAN-NX-200-v2#5",
+          "TKT-F04-1#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 597.2
+      },
+      {
+        "qid": "F05-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 7.25,
+        "cites": [
+          "TKT-F05-1#0",
+          "WIKI-F05#0"
+        ],
+        "model": "extractive(large-stub)",
+        "ms": 473.3
+      },
+      {
+        "qid": "F06-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 7.8,
+        "cites": [
+          "TKT-F06-1#0",
+          "WIKI-F06#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 567.0
+      },
+      {
+        "qid": "F07-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 6.14,
+        "cites": [
+          "MAN-S7-v2#4",
+          "TKT-F07-1#0"
+        ],
+        "model": "extractive(large-stub)",
+        "ms": 490.6
+      },
+      {
+        "qid": "F08-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 7.05,
+        "cites": [
+          "TKT-F08-1#0",
+          "WIKI-F08#0"
+        ],
+        "model": "extractive(large-stub)",
+        "ms": 660.9
+      },
+      {
+        "qid": "F09-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 6.75,
+        "cites": [
+          "TKT-F09-1#0",
+          "WIKI-F09#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 483.4
+      },
+      {
+        "qid": "F10-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 6.99,
+        "cites": [
+          "TKT-F10-1#0",
+          "WIKI-F10#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 558.0
+      },
+      {
+        "qid": "F11-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 7.58,
+        "cites": [
+          "MAN-PB-14-v2#4",
+          "TKT-F11-1#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 476.2
+      },
+      {
+        "qid": "F12-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 8.06,
+        "cites": [
+          "TKT-F12-1#0",
+          "WIKI-F12#0"
+        ],
+        "model": "extractive(large-stub)",
+        "ms": 447.0
+      },
+      {
+        "qid": "F13-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 6.35,
+        "cites": [
+          "TKT-F13-1#0",
+          "WIKI-F13#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 579.3
+      },
+      {
+        "qid": "F14-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 7.06,
+        "cites": [
+          "MAN-C3-v2#0",
+          "TKT-F14-1#0"
+        ],
+        "model": "extractive(large-stub)",
+        "ms": 853.4
+      },
+      {
+        "qid": "F15-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 7.49,
+        "cites": [
+          "TKT-F15-1#0",
+          "WIKI-F15#0"
+        ],
+        "model": "extractive(large-stub)",
+        "ms": 531.8
+      },
+      {
+        "qid": "F16-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 8.02,
+        "cites": [
+          "TKT-F16-1#0",
+          "TKT-F16-2#0"
+        ],
+        "model": "extractive(large-stub)",
+        "ms": 522.2
+      },
+      {
+        "qid": "F02-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 4.3,
+        "cites": [
+          "MAN-NX-200-v2#1",
+          "MAN-NX-200-v2#3"
+        ],
+        "model": "extractive(large-stub)",
+        "ms": 512.9
+      },
+      {
+        "qid": "F04-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 5.43,
+        "cites": [
+          "MAN-NX-200-v2#1",
+          "MAN-NX-200-v2#5"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 551.9
+      },
+      {
+        "qid": "F06-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 5.4,
+        "cites": [
+          "MAN-S7-v2#1",
+          "MAN-S7-v2#3"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 449.2
+      },
+      {
+        "qid": "F08-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 4.55,
+        "cites": [
+          "MAN-S7-v2#5"
+        ],
+        "model": "extractive(large-stub)",
+        "ms": 545.3
+      },
+      {
+        "qid": "F10-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 5.12,
+        "cites": [
+          "MAN-PB-14-v2#3",
+          "WIKI-F10#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 492.4
+      },
+      {
+        "qid": "F12-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 5.68,
+        "cites": [
+          "MAN-PB-14-v2#5",
+          "WIKI-F12#0"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 377.4
+      },
+      {
+        "qid": "F14-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 5.09,
+        "cites": [],
+        "model": "extractive(large-stub)",
+        "ms": 538.7
+      },
+      {
+        "qid": "F16-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 5.49,
+        "cites": [
+          "MAN-C3-v2#1",
+          "MAN-C3-v2#5"
+        ],
+        "model": "extractive(small-stub)",
+        "ms": 343.9
+      },
+      {
+        "qid": "F04-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": -2.61,
+        "cites": [],
+        "model": null,
+        "ms": 704.8
+      },
+      {
+        "qid": "F09-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": 0.64,
+        "cites": [],
+        "model": null,
+        "ms": 567.9
+      },
+      {
+        "qid": "F13-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": -3.35,
+        "cites": [],
+        "model": null,
+        "ms": 583.9
+      },
+      {
+        "qid": "F16-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": -1.73,
+        "cites": [],
+        "model": null,
+        "ms": 763.6
+      },
+      {
+        "qid": "U02",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": -5.72,
+        "cites": [],
+        "model": null,
+        "ms": 499.0
+      },
+      {
+        "qid": "U04",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": -1.5,
+        "cites": [],
+        "model": null,
+        "ms": 611.7
+      },
+      {
+        "qid": "U06",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": -0.27,
+        "cites": [],
+        "model": null,
+        "ms": 422.7
+      },
+      {
+        "qid": "U08",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": -0.81,
+        "cites": [],
+        "model": null,
+        "ms": 495.5
+      },
+      {
+        "qid": "L2-01",
+        "kind": "restricted_l2",
+        "abstained": false,
+        "conf": 8.52,
+        "cites": [
+          "MAN-NX-200-v2#4",
+          "WIKI-ENG-01#0"
+        ],
+        "model": "extractive(large-stub)",
+        "ms": 506.0
+      }
+    ]
+  }
+}

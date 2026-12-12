@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/emb_*.npy
+logs/*.jsonl
+.env
+.venv/

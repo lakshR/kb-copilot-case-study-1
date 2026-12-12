@@ -1,0 +1,41 @@
+{
+  "n_docs": 55,
+  "by_type": {
+    "manual": 5,
+    "wiki": 17,
+    "ticket": 33
+  },
+  "by_tier": {
+    "public": 20,
+    "internal": 33,
+    "restricted": 2
+  },
+  "by_status": {
+    "current": 54,
+    "superseded": 1
+  },
+  "chars_by_type": {
+    "wiki": [
+      122,
+      708
+    ],
+    "manual": [
+      1690,
+      2030
+    ],
+    "ticket": [
+      196,
+      384
+    ]
+  },
+  "n_golden": 66,
+  "golden_by_kind": {
+    "literal": 16,
+    "paraphrase": 16,
+    "code_only": 16,
+    "hard_paraphrase": 8,
+    "unanswerable": 8,
+    "conflict": 1,
+    "restricted_l2": 1
+  }
+}

@@ -1,0 +1,19 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 5877.41it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 2684.17it/s]
+gen=llm split=all n=66
+KPI                                               v1              v2
+n                                                 66              66
+false_idk_rate                                 0.534           0.138
+false_answer_rate_unanswerable                   0.0             0.0
+citation_accuracy                              0.957             1.0
+groundedness                                   0.704            0.92
+hallucination_rate                             0.296            0.08
+key_fact_rate                                  0.611           0.778
+agent_override_rate_proxy                      0.591           0.182
+stale_doc_citations                                2               0
+uncited_lines_dropped                              1               0
+conflict_surfaced                                0/1             1/1
+latency_p50_ms                                    34            1949
+latency_p95_ms                                  1536            2534
+models_used                         {"claude-haiku-5-5": 30}{"claude-haiku-5-5": 28, "claude-sonnet-5-5": 22}

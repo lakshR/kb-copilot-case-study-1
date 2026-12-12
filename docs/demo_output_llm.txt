@@ -1,0 +1,141 @@
+
+====================================================================================================
+ACT 1 - TWO REAL VERSIONS (same question, different retrieval behaviour)
+====================================================================================================
+
+--- v1: Baseline: dense-only retrieval, no re-ranking, no conflict awareness.
+  version=v1 retrieval=primary conf=0.25/cutoff=0.684 abstained=True model=None 17ms
+  top sources: MAN-NX-200-v1#1(0.247), MAN-NX-200-v2#2(0.245), MAN-NX-200-v2#1(0.245)
+  answer: INSUFFICIENT SOURCES - the knowledge base does not contain a grounded answer. Recommend escalating to a senior (L2) agent rather than sending a guess.
+
+--- v2: Hybrid BM25+dense (RRF) -> cross-encoder re-rank, tuned cutoff, version-conflict detection.
+  version=v2 retrieval=primary conf=3.81/cutoff=3.415 abstained=False model=claude-sonnet-5-5 1963ms
+  top sources: MAN-S7-v2#1(3.815), MAN-S7-v2#4(3.753), WIKI-F08#0(2.222)
+  answer: E-2230 means the secure erase failed. [MAN-S7-v2#1]
+          Cause: the drive is in the ATA frozen state set by the BIOS. [MAN-S7-v2#4]
+          1. Put the system to sleep and wake it to clear the frozen state, or hot-plug the drive. [MAN-S7-v2#4]
+          2. Verify with hdparm -I that the drive shows 'not frozen'. [MAN-S7-v2#4]
+          3. Re-run the secure erase from the Toolbox. [MAN-S7-v2#4]
+          4. Confirm the Sanitize status reads Completed. [MAN-S7-v2#4]
+  [OK] v1 and v2 behave differently on the same query (v1 abstains, v2 answers with citation)
+
+====================================================================================================
+ACT 2 - LIVE ROLLBACK v2 -> v1 via the registry (no restart), behaviour changes
+====================================================================================================
+active before: {'active': 'v2', 'previous': 'v1'}
+  version=v2 retrieval=primary conf=3.81/cutoff=3.415 abstained=False model=claude-sonnet-5-5 1880ms
+  top sources: MAN-S7-v2#1(3.815), MAN-S7-v2#4(3.753), WIKI-F08#0(2.222)
+  answer: E-2230 means the secure erase failed. [MAN-S7-v2#1]
+          Cause: the drive is in the ATA frozen state set by the BIOS. [MAN-S7-v2#4]
+          1. Put the system to sleep and wake it to clear the frozen state, or hot-plug the drive. [MAN-S7-v2#4]
+          2. Verify with hdparm -I that the drive shows 'not frozen'. [MAN-S7-v2#4]
+          3. Re-run the secure erase from the Toolbox. [MAN-S7-v2#4]
+          4. Confirm the Sanitize status reads Completed. [MAN-S7-v2#4]
+
+>>> registry.rollback()
+{'active': 'v1', 'previous': 'v2'}
+  version=v1 retrieval=primary conf=0.25/cutoff=0.684 abstained=True model=None 15ms
+  top sources: MAN-NX-200-v1#1(0.247), MAN-NX-200-v2#2(0.245), MAN-NX-200-v2#1(0.245)
+  answer: INSUFFICIENT SOURCES - the knowledge base does not contain a grounded answer. Recommend escalating to a senior (L2) agent rather than sending a guess.
+  [OK] rollback v2->v1 took effect live and retrieval behaviour changed
+
+conflict question after rollback (v1 has no conflict awareness):
+  version=v1 retrieval=primary conf=0.57/cutoff=0.684 abstained=True model=None 18ms
+  top sources: MAN-NX-200-v1#4(0.569), MAN-NX-200-v2#4(0.568), WIKI-F03#1(0.563)
+  answer: INSUFFICIENT SOURCES - the knowledge base does not contain a grounded answer. Recommend escalating to a senior (L2) agent rather than sending a guess.
+
+>>> promote v2 again
+{'active': 'v2', 'previous': 'v1'}
+  version=v2 retrieval=primary conf=8.17/cutoff=3.415 abstained=False model=claude-sonnet-5-5 2106ms
+  top sources: MAN-NX-200-v2#4(8.168), MAN-NX-200-v1#4(8.12), TKT-F03-2#0(7.071)
+  ! CONFLICT: manual-NX-200 v1.2 (superseded) says something different from v2.0 (current). Draft uses the CURRENT version only; verify before sending.
+  answer: Hold the RESET button for 15 seconds, until the power LED flashes white. [MAN-NX-200-v2#4]
+          Cause: a factory reset is required to clear a lost admin password. [MAN-NX-200-v2#4]
+          1. With the router powered on, find the recessed RESET pinhole on the rear panel. [MAN-NX-200-v2#4]
+          2. Hold RESET for 15 seconds until the power LED flashes white. [MAN-NX-200-v2#4]
+          3. Release the button and wait 2 minutes for the router to reboot with default settings. [MAN-NX-200-v2#4]
+          4. Log in with the default credentials printed on the bottom label. [MAN-NX-200-v2#4]
+  [OK] v2 surfaces the stale-manual conflict and answers with the current 15 s value
+
+audit trail (logs/version_history.jsonl, last 3):
+  {"ts": "2026-12-12T05:34:42", "event": "promote", "from": "v1", "to": "v2"}
+  {"ts": "2026-12-12T05:34:46", "event": "rollback", "from": "v2", "to": "v1"}
+  {"ts": "2026-12-12T05:34:46", "event": "promote", "from": "v1", "to": "v2"}
+
+
+====================================================================================================
+ACT 3 - FALLBACK: primary retriever FAILS (injected timeout) -> BM25 keyword fallback
+====================================================================================================
+  version=v2 retrieval=bm25_fallback conf=30.46/cutoff=7.456 abstained=False model=claude-haiku-5-5 3215ms
+  top sources: TKT-F13-1#0(30.46), WIKI-F13#0(27.162), WIKI-F13#1(14.27)
+  ! Primary retriever failed - using keyword-only fallback retrieval (lower recall).
+  ~ event: {'type': 'retriever_fallback', 'reason': 'TimeoutError: '}
+  answer: Likely cause: the RTSP service port 8554 is blocked or the camera lost its network lease [MAN-C3-v2#2].
+          1. Confirm the camera link LED is solid blue [MAN-C3-v2#2].
+          2. Verify port 8554 is open between the viewer and the camera [MAN-C3-v2#2].
+          3. Reboot the camera by removing PoE power for 10 seconds [MAN-C3-v2#2].
+          4. Re-add the camera in the viewer using rtsp://<ip>:8554/stream1 [MAN-C3-v2#2].
+          The device may log error E-5001 [WIKI-F13#0].
+  [OK] retriever failure -> BM25 fallback, still a cited answer
+
+====================================================================================================
+ACT 3b - FALLBACK: primary generation model FAILS -> second model -> offline extractive
+====================================================================================================
+  version=v2 retrieval=primary conf=7.31/cutoff=3.415 abstained=False model=claude-sonnet-5-5 2396ms
+  top sources: TKT-F15-1#0(7.314), MAN-C3-v2#4(5.825), MAN-C3-v2#5(4.254)
+  ! Generation fallback used: claude-haiku-5-5 -> claude-sonnet-5-5
+  ~ event: {'type': 'llm_fallback', 'failed': 'claude-haiku-5-5', 'reason': 'RuntimeError: [injected] llm_small unavailable'}
+  answer: E-5022 means insufficient PoE power. [MAN-C3-v2#1]
+          Cause: the switch provides 802.3af (15.4 W), but the C3 needs 802.3at (25.5 W) for IR. [MAN-C3-v2#4]
+          1. Check the PoE class of the switch port. [MAN-C3-v2#4]
+          2. Move the camera to an 802.3at (PoE+) port or use a PoE+ injector. [MAN-C3-v2#4]
+          3. Use Cat5e or better cable under 100 m. [MAN-C3-v2#4]
+          4. Verify the camera stays up for an hour with IR enabled. [MAN-C3-v2#4]
+          A similar ticket (reboots when IR turned on, E-5022) was fixed by using an 802.3at (PoE+) port or injector. [TKT-F15-1#
+  [OK] small model down -> fell back to the large model
+
+  ...and now BOTH LLMs down (large one times out):
+  version=v2 retrieval=primary conf=7.31/cutoff=3.415 abstained=False model=extractive-offline 5467ms
+  top sources: TKT-F15-1#0(7.314), MAN-C3-v2#4(5.825), MAN-C3-v2#5(4.254)
+  ! Generation fallback used: claude-haiku-5-5 -> claude-sonnet-5-5 -> extractive-offline
+  ! Offline extractive draft (no generation model available): verbatim KB sentences only - verify before sending.
+  ~ event: {'type': 'llm_fallback', 'failed': 'claude-haiku-5-5', 'reason': 'RuntimeError: [injected] llm_small unavailable'}
+  ~ event: {'type': 'llm_fallback', 'failed': 'claude-sonnet-5-5', 'reason': 'TimeoutError: '}
+  answer: fixed by: Use an 802.3at (PoE+) port or injector. [TKT-F15-1#0]
+          Cause: the switch provides 802.3af (15.4 W) but the C3 needs 802.3at (25.5 W) for IR. [MAN-C3-v2#4]
+          Notes: cust says camera keeps rebooting when the infrared lights turn on. [TKT-F15-1#0]
+          Check the PoE class of the switch port. [MAN-C3-v2#4]
+  [OK] both LLMs down -> offline extractive draft, still cited
+
+====================================================================================================
+ACT 4 - MODEL ROUTER: policy = risk/complexity tier + cost ceiling
+====================================================================================================
+
+Q: E-5022 on EdgeCam C3 - what is the fix?
+  router -> SMALL  (confident single-topic lookup)  model=claude-haiku-5-5
+
+Q: How long do I hold the reset button on the NX-200 to factory reset it?
+  router -> LARGE  (source conflict)  model=claude-sonnet-5-5
+
+Q: Customer says their laptop is stuck not charging and also the fan is very loud, what should I do?
+  router -> LARGE  (confidence 4.15 < 4.873; 4 distinct docs)  model=claude-sonnet-5-5
+
+cost ceiling: simulating exhausted budget forces the cheap model
+  router -> SMALL  (budget ceiling reached -> forced small; source conflict)
+  [OK] router sends different queries to two different models by policy
+  [OK] cost ceiling forces the cheap model
+
+====================================================================================================
+SUMMARY
+====================================================================================================
+  [OK] v1 and v2 behave differently on the same query (v1 abstains, v2 answers with citation)
+  [OK] rollback v2->v1 took effect live and retrieval behaviour changed
+  [OK] v2 surfaces the stale-manual conflict and answers with the current 15 s value
+  [OK] retriever failure -> BM25 fallback, still a cited answer
+  [OK] small model down -> fell back to the large model
+  [OK] both LLMs down -> offline extractive draft, still cited
+  [OK] router sends different queries to two different models by policy
+  [OK] cost ceiling forces the cheap model
+
+  8/8 checks passed; per-act seconds: 1=2s, 2=4s, 3=3s, 3b=8s, 4=11s; total 28s (brief allows 15-20 min per group demo)
+Audit trail: logs/requests.jsonl, logs/version_history.jsonl

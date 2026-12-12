@@ -1,0 +1,1442 @@
+{
+  "v1": {
+    "n": 66,
+    "false_idk_rate": 0.534,
+    "false_answer_rate_unanswerable": 0.0,
+    "citation_accuracy": 0.957,
+    "groundedness": 0.704,
+    "hallucination_rate": 0.296,
+    "key_fact_rate": 0.611,
+    "agent_override_rate_proxy": 0.591,
+    "stale_doc_citations": 2,
+    "uncited_lines_dropped": 1,
+    "conflict_surfaced": "0/1",
+    "latency_p50_ms": 34,
+    "latency_p95_ms": 1536,
+    "models_used": {
+      "claude-haiku-5-5": 30
+    },
+    "per_item": [
+      {
+        "qid": "F01-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 0.78,
+        "cites": [
+          "MAN-NX-200-v2#1",
+          "MAN-NX-200-v2#2"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1873.4
+      },
+      {
+        "qid": "F01-para",
+        "kind": "paraphrase",
+        "abstained": true,
+        "conf": 0.63,
+        "cites": [],
+        "model": null,
+        "ms": 24.1
+      },
+      {
+        "qid": "F02-lit",
+        "kind": "literal",
+        "abstained": true,
+        "conf": 0.75,
+        "cites": [],
+        "model": "claude-haiku-5-5",
+        "ms": 739.4
+      },
+      {
+        "qid": "F02-para",
+        "kind": "paraphrase",
+        "abstained": true,
+        "conf": 0.68,
+        "cites": [],
+        "model": null,
+        "ms": 18.7
+      },
+      {
+        "qid": "F03-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 0.79,
+        "cites": [
+          "MAN-NX-200-v1#4",
+          "MAN-NX-200-v2#4"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1513.1
+      },
+      {
+        "qid": "F03-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.76,
+        "cites": [
+          "TKT-F03-1#0",
+          "WIKI-F03#0",
+          "WIKI-F03#1"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1430.3
+      },
+      {
+        "qid": "F04-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 0.75,
+        "cites": [
+          "MAN-NX-200-v1#5",
+          "MAN-NX-200-v2#5"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1543.3
+      },
+      {
+        "qid": "F04-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.69,
+        "cites": [
+          "MAN-NX-200-v2#5"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1496.2
+      },
+      {
+        "qid": "F05-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 0.78,
+        "cites": [
+          "MAN-S7-v2#2"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1267.3
+      },
+      {
+        "qid": "F05-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.8,
+        "cites": [
+          "TKT-F05-1#0",
+          "TKT-F05-2#0",
+          "WIKI-F05#0"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1500.8
+      },
+      {
+        "qid": "F06-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 0.77,
+        "cites": [
+          "MAN-S7-v2#3"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1271.2
+      },
+      {
+        "qid": "F06-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.83,
+        "cites": [
+          "TKT-F06-1#0",
+          "WIKI-F06#0",
+          "WIKI-F06#1"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1687.1
+      },
+      {
+        "qid": "F07-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 0.81,
+        "cites": [
+          "MAN-S7-v2#4"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1123.5
+      },
+      {
+        "qid": "F07-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.74,
+        "cites": [
+          "MAN-S7-v2#4"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1195.3
+      },
+      {
+        "qid": "F08-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 0.78,
+        "cites": [
+          "MAN-S7-v2#5"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1146.2
+      },
+      {
+        "qid": "F08-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.76,
+        "cites": [
+          "TKT-F08-1#0",
+          "WIKI-F08#0"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1612.3
+      },
+      {
+        "qid": "F09-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 0.8,
+        "cites": [
+          "MAN-PB-14-v2#2",
+          "TKT-F09-1#0"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1306.1
+      },
+      {
+        "qid": "F09-para",
+        "kind": "paraphrase",
+        "abstained": true,
+        "conf": 0.68,
+        "cites": [],
+        "model": null,
+        "ms": 18.6
+      },
+      {
+        "qid": "F10-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 0.72,
+        "cites": [
+          "MAN-PB-14-v2#3"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1337.4
+      },
+      {
+        "qid": "F10-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.73,
+        "cites": [
+          "TKT-F10-1#0",
+          "WIKI-F10#0",
+          "WIKI-F10#2"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1247.6
+      },
+      {
+        "qid": "F11-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 0.74,
+        "cites": [
+          "MAN-PB-14-v2#4"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1131.7
+      },
+      {
+        "qid": "F11-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.78,
+        "cites": [
+          "MAN-PB-14-v2#4"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1279.9
+      },
+      {
+        "qid": "F12-lit",
+        "kind": "literal",
+        "abstained": true,
+        "conf": 0.73,
+        "cites": [],
+        "model": "claude-haiku-5-5",
+        "ms": 923.2
+      },
+      {
+        "qid": "F12-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.75,
+        "cites": [
+          "WIKI-F12#0",
+          "WIKI-F12#1"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1429.2
+      },
+      {
+        "qid": "F13-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 0.75,
+        "cites": [
+          "MAN-C3-v2#2"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1195.3
+      },
+      {
+        "qid": "F13-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.72,
+        "cites": [
+          "TKT-F13-1#0",
+          "WIKI-F13#0",
+          "WIKI-F13#1"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1246.8
+      },
+      {
+        "qid": "F14-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 0.7,
+        "cites": [
+          "MAN-C3-v2#3"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1161.4
+      },
+      {
+        "qid": "F14-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.8,
+        "cites": [
+          "MAN-C3-v2#3",
+          "TKT-F14-1#0"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1242.7
+      },
+      {
+        "qid": "F15-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 0.73,
+        "cites": [
+          "MAN-C3-v2#4"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1251.6
+      },
+      {
+        "qid": "F15-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.81,
+        "cites": [
+          "TKT-F15-1#0",
+          "TKT-F15-2#0",
+          "WIKI-F15#0"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1326.8
+      },
+      {
+        "qid": "F16-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 0.77,
+        "cites": [
+          "MAN-C3-v2#5"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1179.2
+      },
+      {
+        "qid": "F16-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 0.78,
+        "cites": [
+          "MAN-C3-v2#5"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1236.5
+      },
+      {
+        "qid": "F01-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.36,
+        "cites": [],
+        "model": null,
+        "ms": 14.4
+      },
+      {
+        "qid": "F02-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.34,
+        "cites": [],
+        "model": null,
+        "ms": 13.8
+      },
+      {
+        "qid": "F03-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.39,
+        "cites": [],
+        "model": null,
+        "ms": 13.7
+      },
+      {
+        "qid": "F04-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.35,
+        "cites": [],
+        "model": null,
+        "ms": 13.9
+      },
+      {
+        "qid": "F05-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.28,
+        "cites": [],
+        "model": null,
+        "ms": 13.4
+      },
+      {
+        "qid": "F06-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.32,
+        "cites": [],
+        "model": null,
+        "ms": 13.7
+      },
+      {
+        "qid": "F07-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.25,
+        "cites": [],
+        "model": null,
+        "ms": 13.4
+      },
+      {
+        "qid": "F08-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.3,
+        "cites": [],
+        "model": null,
+        "ms": 14.4
+      },
+      {
+        "qid": "F09-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.29,
+        "cites": [],
+        "model": null,
+        "ms": 21.6
+      },
+      {
+        "qid": "F10-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.33,
+        "cites": [],
+        "model": null,
+        "ms": 28.3
+      },
+      {
+        "qid": "F11-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.28,
+        "cites": [],
+        "model": null,
+        "ms": 16.8
+      },
+      {
+        "qid": "F12-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.28,
+        "cites": [],
+        "model": null,
+        "ms": 15.9
+      },
+      {
+        "qid": "F13-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.27,
+        "cites": [],
+        "model": null,
+        "ms": 14.9
+      },
+      {
+        "qid": "F14-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.24,
+        "cites": [],
+        "model": null,
+        "ms": 16.5
+      },
+      {
+        "qid": "F15-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.25,
+        "cites": [],
+        "model": null,
+        "ms": 18.4
+      },
+      {
+        "qid": "F16-code",
+        "kind": "code_only",
+        "abstained": true,
+        "conf": 0.35,
+        "cites": [],
+        "model": null,
+        "ms": 36.3
+      },
+      {
+        "qid": "F01-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": 0.66,
+        "cites": [],
+        "model": null,
+        "ms": 32.3
+      },
+      {
+        "qid": "F04-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": 0.44,
+        "cites": [],
+        "model": null,
+        "ms": 30.8
+      },
+      {
+        "qid": "F07-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": 0.65,
+        "cites": [],
+        "model": null,
+        "ms": 26.6
+      },
+      {
+        "qid": "F09-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": 0.57,
+        "cites": [],
+        "model": null,
+        "ms": 30.6
+      },
+      {
+        "qid": "F11-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": 0.56,
+        "cites": [],
+        "model": null,
+        "ms": 17.0
+      },
+      {
+        "qid": "F13-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": 0.57,
+        "cites": [],
+        "model": null,
+        "ms": 17.2
+      },
+      {
+        "qid": "F14-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": 0.64,
+        "cites": [],
+        "model": null,
+        "ms": 18.2
+      },
+      {
+        "qid": "F16-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": 0.63,
+        "cites": [],
+        "model": null,
+        "ms": 25.7
+      },
+      {
+        "qid": "U01",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": 0.49,
+        "cites": [],
+        "model": null,
+        "ms": 32.4
+      },
+      {
+        "qid": "U02",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": 0.35,
+        "cites": [],
+        "model": null,
+        "ms": 18.0
+      },
+      {
+        "qid": "U03",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": 0.67,
+        "cites": [],
+        "model": null,
+        "ms": 18.6
+      },
+      {
+        "qid": "U04",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": 0.39,
+        "cites": [],
+        "model": null,
+        "ms": 23.4
+      },
+      {
+        "qid": "U05",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": 0.57,
+        "cites": [],
+        "model": null,
+        "ms": 69.7
+      },
+      {
+        "qid": "U06",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": 0.57,
+        "cites": [],
+        "model": null,
+        "ms": 29.0
+      },
+      {
+        "qid": "U07",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": 0.36,
+        "cites": [],
+        "model": null,
+        "ms": 38.2
+      },
+      {
+        "qid": "U08",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": 0.42,
+        "cites": [],
+        "model": null,
+        "ms": 29.3
+      },
+      {
+        "qid": "C01",
+        "kind": "conflict",
+        "abstained": true,
+        "conf": 0.57,
+        "cites": [],
+        "model": null,
+        "ms": 28.8
+      },
+      {
+        "qid": "L2-01",
+        "kind": "restricted_l2",
+        "abstained": true,
+        "conf": 0.78,
+        "cites": [],
+        "model": "claude-haiku-5-5",
+        "ms": 1053.4
+      }
+    ]
+  },
+  "v2": {
+    "n": 66,
+    "false_idk_rate": 0.138,
+    "false_answer_rate_unanswerable": 0.0,
+    "citation_accuracy": 1.0,
+    "groundedness": 0.92,
+    "hallucination_rate": 0.08,
+    "key_fact_rate": 0.778,
+    "agent_override_rate_proxy": 0.182,
+    "stale_doc_citations": 0,
+    "uncited_lines_dropped": 0,
+    "conflict_surfaced": "1/1",
+    "latency_p50_ms": 1949,
+    "latency_p95_ms": 2534,
+    "models_used": {
+      "claude-haiku-5-5": 28,
+      "claude-sonnet-5-5": 22
+    },
+    "per_item": [
+      {
+        "qid": "F01-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 5.46,
+        "cites": [
+          "MAN-NX-200-v2#2"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 2014.8
+      },
+      {
+        "qid": "F01-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 6.97,
+        "cites": [
+          "TKT-F01-1#0",
+          "TKT-F01-2#0",
+          "WIKI-F01#0"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2314.7
+      },
+      {
+        "qid": "F02-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 6.98,
+        "cites": [
+          "MAN-NX-200-v2#3",
+          "TKT-F02-2#0"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1979.8
+      },
+      {
+        "qid": "F02-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 7.24,
+        "cites": [
+          "TKT-F02-1#0",
+          "TKT-F02-2#0",
+          "WIKI-F02#0"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2155.0
+      },
+      {
+        "qid": "F03-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 6.42,
+        "cites": [
+          "MAN-NX-200-v2#4"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2236.7
+      },
+      {
+        "qid": "F03-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 6.91,
+        "cites": [
+          "MAN-NX-200-v2#4",
+          "TKT-F03-1#0"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2330.4
+      },
+      {
+        "qid": "F04-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 6.28,
+        "cites": [
+          "MAN-NX-200-v2#5",
+          "TKT-F04-2#0"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 2140.3
+      },
+      {
+        "qid": "F04-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 6.46,
+        "cites": [
+          "MAN-NX-200-v2#5",
+          "TKT-F04-1#0"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 2131.8
+      },
+      {
+        "qid": "F05-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 7.18,
+        "cites": [
+          "MAN-S7-v2#2"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1674.9
+      },
+      {
+        "qid": "F05-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 7.25,
+        "cites": [
+          "MAN-S7-v2#2"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2249.3
+      },
+      {
+        "qid": "F06-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 6.8,
+        "cites": [
+          "MAN-S7-v2#3",
+          "TKT-F06-1#0"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1962.5
+      },
+      {
+        "qid": "F06-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 7.8,
+        "cites": [
+          "MAN-S7-v2#3"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1958.0
+      },
+      {
+        "qid": "F07-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 5.75,
+        "cites": [
+          "MAN-S7-v2#4"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1776.8
+      },
+      {
+        "qid": "F07-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 6.14,
+        "cites": [
+          "MAN-S7-v2#4",
+          "TKT-F07-1#0",
+          "TKT-F07-2#0"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2438.7
+      },
+      {
+        "qid": "F08-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 6.82,
+        "cites": [
+          "MAN-S7-v2#5"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1767.7
+      },
+      {
+        "qid": "F08-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 7.05,
+        "cites": [
+          "TKT-F08-1#0",
+          "TKT-F08-2#0",
+          "WIKI-F08#0"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 1812.5
+      },
+      {
+        "qid": "F09-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 7.39,
+        "cites": [
+          "MAN-PB-14-v2#2",
+          "TKT-F09-1#0"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1851.9
+      },
+      {
+        "qid": "F09-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 6.75,
+        "cites": [
+          "MAN-PB-14-v2#2",
+          "WIKI-F09#0"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1926.8
+      },
+      {
+        "qid": "F10-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 6.59,
+        "cites": [
+          "MAN-PB-14-v2#3"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 2026.5
+      },
+      {
+        "qid": "F10-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 6.99,
+        "cites": [
+          "TKT-F10-1#0",
+          "WIKI-F10#0",
+          "WIKI-F10#1"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1998.0
+      },
+      {
+        "qid": "F11-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 6.97,
+        "cites": [
+          "MAN-PB-14-v2#4",
+          "TKT-F11-2#0"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2502.5
+      },
+      {
+        "qid": "F11-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 7.58,
+        "cites": [
+          "MAN-PB-14-v2#4"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1753.5
+      },
+      {
+        "qid": "F12-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 7.49,
+        "cites": [
+          "MAN-PB-14-v2#5"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1765.4
+      },
+      {
+        "qid": "F12-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 8.06,
+        "cites": [
+          "MAN-PB-14-v2#5"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2020.7
+      },
+      {
+        "qid": "F13-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 5.62,
+        "cites": [
+          "MAN-C3-v2#2"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1755.2
+      },
+      {
+        "qid": "F13-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 6.35,
+        "cites": [
+          "MAN-C3-v2#2"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1899.1
+      },
+      {
+        "qid": "F14-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 6.89,
+        "cites": [
+          "MAN-C3-v2#3",
+          "TKT-F14-2#0"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1925.8
+      },
+      {
+        "qid": "F14-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 7.06,
+        "cites": [
+          "TKT-F14-1#0",
+          "TKT-F14-2#0"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2866.0
+      },
+      {
+        "qid": "F15-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 7.31,
+        "cites": [
+          "MAN-C3-v2#4",
+          "TKT-F15-1#0"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 2136.3
+      },
+      {
+        "qid": "F15-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 7.49,
+        "cites": [
+          "TKT-F15-1#0",
+          "TKT-F15-2#0",
+          "WIKI-F15#0"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2269.7
+      },
+      {
+        "qid": "F16-lit",
+        "kind": "literal",
+        "abstained": false,
+        "conf": 5.99,
+        "cites": [
+          "MAN-C3-v2#5"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 2028.1
+      },
+      {
+        "qid": "F16-para",
+        "kind": "paraphrase",
+        "abstained": false,
+        "conf": 8.02,
+        "cites": [
+          "MAN-C3-v2#5",
+          "TKT-F16-1#0"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2499.8
+      },
+      {
+        "qid": "F01-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 5.64,
+        "cites": [
+          "MAN-NX-200-v2#1",
+          "MAN-NX-200-v2#2"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1994.6
+      },
+      {
+        "qid": "F02-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 4.3,
+        "cites": [
+          "MAN-NX-200-v2#1",
+          "MAN-NX-200-v2#3"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2197.7
+      },
+      {
+        "qid": "F03-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 4.54,
+        "cites": [
+          "MAN-NX-200-v2#4"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2077.9
+      },
+      {
+        "qid": "F04-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 5.43,
+        "cites": [
+          "MAN-NX-200-v2#1",
+          "MAN-NX-200-v2#5"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 2002.5
+      },
+      {
+        "qid": "F05-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 5.52,
+        "cites": [
+          "MAN-S7-v2#1",
+          "MAN-S7-v2#2"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1639.4
+      },
+      {
+        "qid": "F06-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 5.4,
+        "cites": [
+          "MAN-S7-v2#1",
+          "MAN-S7-v2#3"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1838.5
+      },
+      {
+        "qid": "F07-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 3.81,
+        "cites": [
+          "MAN-S7-v2#1",
+          "MAN-S7-v2#4"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2045.0
+      },
+      {
+        "qid": "F08-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 4.55,
+        "cites": [
+          "MAN-S7-v2#1",
+          "MAN-S7-v2#5"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2063.0
+      },
+      {
+        "qid": "F09-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 5.55,
+        "cites": [
+          "MAN-PB-14-v2#1",
+          "MAN-PB-14-v2#2"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1823.5
+      },
+      {
+        "qid": "F10-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 5.12,
+        "cites": [
+          "MAN-PB-14-v2#1",
+          "MAN-PB-14-v2#3"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 2003.8
+      },
+      {
+        "qid": "F11-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 4.27,
+        "cites": [
+          "MAN-PB-14-v2#1"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 3406.1
+      },
+      {
+        "qid": "F12-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 5.68,
+        "cites": [
+          "MAN-PB-14-v2#1",
+          "MAN-PB-14-v2#5",
+          "WIKI-F12#0"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1939.6
+      },
+      {
+        "qid": "F13-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 4.87,
+        "cites": [
+          "MAN-C3-v2#2",
+          "WIKI-F13#0"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2057.5
+      },
+      {
+        "qid": "F14-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 5.09,
+        "cites": [
+          "MAN-C3-v2#3",
+          "TKT-F14-2#0"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 1897.9
+      },
+      {
+        "qid": "F15-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 6.17,
+        "cites": [
+          "MAN-C3-v2#4",
+          "WIKI-F15#0"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2331.8
+      },
+      {
+        "qid": "F16-code",
+        "kind": "code_only",
+        "abstained": false,
+        "conf": 5.49,
+        "cites": [
+          "MAN-C3-v2#5"
+        ],
+        "model": "claude-haiku-5-5",
+        "ms": 1893.8
+      },
+      {
+        "qid": "F01-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": -5.25,
+        "cites": [],
+        "model": null,
+        "ms": 573.9
+      },
+      {
+        "qid": "F04-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": -2.61,
+        "cites": [],
+        "model": null,
+        "ms": 574.1
+      },
+      {
+        "qid": "F07-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": -2.22,
+        "cites": [],
+        "model": null,
+        "ms": 510.7
+      },
+      {
+        "qid": "F09-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": 0.64,
+        "cites": [],
+        "model": null,
+        "ms": 451.9
+      },
+      {
+        "qid": "F11-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": -4.08,
+        "cites": [],
+        "model": null,
+        "ms": 386.1
+      },
+      {
+        "qid": "F13-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": -3.35,
+        "cites": [],
+        "model": null,
+        "ms": 402.5
+      },
+      {
+        "qid": "F14-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": -0.47,
+        "cites": [],
+        "model": null,
+        "ms": 453.4
+      },
+      {
+        "qid": "F16-hard",
+        "kind": "hard_paraphrase",
+        "abstained": true,
+        "conf": -1.73,
+        "cites": [],
+        "model": null,
+        "ms": 449.7
+      },
+      {
+        "qid": "U01",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": -1.5,
+        "cites": [],
+        "model": null,
+        "ms": 449.3
+      },
+      {
+        "qid": "U02",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": -5.72,
+        "cites": [],
+        "model": null,
+        "ms": 501.3
+      },
+      {
+        "qid": "U03",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": 3.02,
+        "cites": [],
+        "model": null,
+        "ms": 422.7
+      },
+      {
+        "qid": "U04",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": -1.5,
+        "cites": [],
+        "model": null,
+        "ms": 445.0
+      },
+      {
+        "qid": "U05",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": 0.45,
+        "cites": [],
+        "model": null,
+        "ms": 503.6
+      },
+      {
+        "qid": "U06",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": -0.27,
+        "cites": [],
+        "model": null,
+        "ms": 480.3
+      },
+      {
+        "qid": "U07",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": -4.42,
+        "cites": [],
+        "model": null,
+        "ms": 402.4
+      },
+      {
+        "qid": "U08",
+        "kind": "unanswerable",
+        "abstained": true,
+        "conf": -0.81,
+        "cites": [],
+        "model": null,
+        "ms": 534.5
+      },
+      {
+        "qid": "C01",
+        "kind": "conflict",
+        "abstained": false,
+        "conf": 8.17,
+        "cites": [
+          "MAN-NX-200-v2#4"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 2544.1
+      },
+      {
+        "qid": "L2-01",
+        "kind": "restricted_l2",
+        "abstained": false,
+        "conf": 8.52,
+        "cites": [
+          "WIKI-ENG-01#0"
+        ],
+        "model": "claude-sonnet-5-5",
+        "ms": 5034.9
+      }
+    ]
+  }
+}

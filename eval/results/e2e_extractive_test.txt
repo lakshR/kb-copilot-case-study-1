@@ -1,0 +1,19 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 3241.03it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 4310.61it/s]
+gen=extractive split=test n=33
+KPI                                               v1              v2
+n                                                 33              33
+false_idk_rate                                 0.517           0.172
+false_answer_rate_unanswerable                   0.0             0.0
+citation_accuracy                              0.964           0.979
+groundedness                                     1.0             1.0
+hallucination_rate                               0.0             0.0
+key_fact_rate                                    1.0             1.0
+agent_override_rate_proxy                      0.455           0.152
+stale_doc_citations                                1               0
+uncited_lines_dropped                              0               0
+conflict_surfaced                                0/0             0/0
+latency_p50_ms                                    22             539
+latency_p95_ms                                    45             774
+models_used                         {"extractive(small-stub)": 14}{"extractive(large-stub)": 14, "extractive(small-stub)": 11}

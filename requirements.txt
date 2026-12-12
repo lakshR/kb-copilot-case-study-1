@@ -1,0 +1,9 @@
+numpy
+scikit-learn
+rank_bm25
+sentence-transformers
+anthropic
+pytest
+fastapi
+uvicorn
+httpx
